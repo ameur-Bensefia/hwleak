@@ -1,0 +1,11 @@
+# Copy this file and set the three dataset folders and the output folder.
+output_dir: ./results
+datasets:
+  handpd:
+    root: /path/to/HandPD          # contains Spiral_HandPD/ and Meander_HandPD/
+  newhandpd:
+    root: /path/to/NewHandPD       # contains the image folders, Signal_Healthy/, Signal_Patient/, NewSpiral.csv, NewMeander.csv
+  pahaw:
+    root: /path/to/PaHaW           # contains PaHaW_public/ and corpus_PaHaW.xlsx
+signals:
+  newhandpd_fs: 100                # assumed sampling rate of the NewHandPD pen (not stated in the release; see README)
