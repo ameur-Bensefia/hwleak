@@ -1,5 +1,7 @@
 # hwleak: writer-identity leakage and dataset confounds in handwriting biomarkers of Parkinson's disease
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25379237.svg)](https://doi.org/10.5281/zenodo.25379237)
+
 Code for the paper *Writer identity leakage and dataset confounds in handwriting analysis for Parkinson's disease
 detection* (A. Bensefia, Pattern Recognition, under review).
 

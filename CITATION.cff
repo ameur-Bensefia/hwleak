@@ -5,6 +5,8 @@ authors:
   - family-names: Bensefia
     given-names: Ameur
 license: MIT
+doi: 10.5281/zenodo.25379237
+repository-code: "https://github.com/ameur-Bensefia/hwleak"
 preferred-citation:
   type: article
   title: "Writer identity leakage and dataset confounds in handwriting analysis for Parkinson's disease detection"
